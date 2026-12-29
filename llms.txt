@@ -1,0 +1,30 @@
+# Tracetile: Trace Tile Art（描花磚：老花磚與鐵窗花描線）
+
+> Tracetile is an iPhone app for tracing vintage floor tiles and old iron window grilles: trace one part and the symmetrical parts grow with it. It is for people who don't draw and want a few calm minutes. Finished pieces can become wallpapers, images, short replay videos, printable PDFs and Home Screen widgets. Free download, 7-day free trial, then a one-time US$2.99 unlock. No subscription, no ads, no account and no data collection. Interface languages: English and Traditional Chinese.
+
+- App Store: Coming soon
+- Pricing: Free download, 7-day free trial, then one-time US$2.99 unlock
+- Last updated: 2026-12-29, version 1.0
+- Platform: iPhone, iOS 18 or later. On iPhone Duo (iOS 27.1 or later) it adapts to the fold: half-open shows tracing on the lower half and the growing wall or window on the upper half; fully open shows a larger layout.
+- Data: stored on the device, never uploaded by the app; no account; no network access by the app (purchases are handled by Apple)
+- How to trace: hold on a faint line and follow it; a tap leaves no ink; one stroke is one line; lift your finger before the next; buttons are Undo, Start Over, Finish for Me
+- Patterns: 12 tiles and 6 iron window grilles, all available from the start; one is marked Today and changes daily
+- Freehand: draw strokes, tap Grow it for me, or Grow another way; Mirror or Pinwheel repetition
+- Colors: three ready-made sets or Custom colors for each part
+- Window view: optional, puts a chosen photo behind the lines; set in Take It With You > Image > Effect
+- Export: Phone wallpaper, Story, Post, Single tile images; 8-12 second replay video with sound; PDF postcard, bookmark and A4/Letter wrapping paper
+- Widgets: small, medium and large Home Screen widgets
+- Apple Pencil: iPhone Duo only, with Apple Pencil (USB-C)
+- After the trial: tracing new patterns, Freehand, making new images, videos or PDFs, and recoloring earlier pieces need the full version; My Wall, widgets and Settings keep working; a tile being traced when the trial ends can be finished; nothing is charged automatically
+- Restore purchases: Settings > Restore Purchases (also on the trial and purchase screens)
+- Not supported: iPad, Apple Watch, Apple Pencil on other iPhones, accounts, cloud sync, social feed or rankings, subscriptions, ads, AI image generation, photo editing, Lock Screen widgets
+
+## Docs
+- [User guide](https://franky5440-afk.github.io/tracetile-site/guide/)
+- [Support](https://franky5440-afk.github.io/tracetile-site/support/)
+- [Privacy policy](https://franky5440-afk.github.io/tracetile-site/privacy/)
+
+## 中文
+- [使用說明](https://franky5440-afk.github.io/tracetile-site/zh/guide/)
+- [支援](https://franky5440-afk.github.io/tracetile-site/zh/support/)
+- [隱私權政策](https://franky5440-afk.github.io/tracetile-site/zh/privacy/)
