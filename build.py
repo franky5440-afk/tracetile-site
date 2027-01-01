@@ -5,7 +5,7 @@ import os
 
 BASE = "https://franky5440-afk.github.io/tracetile-site/"
 EMAIL = "franky5440@hotmail.com"
-UPDATED = "2026-12-29"
+UPDATED = "2027-01-01"
 VERSION = "1.0"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
@@ -47,7 +47,7 @@ EN["index"] = """
 <li><strong>Take it with you.</strong> Wallpapers, social images, a short replay video, postcards, bookmarks, wrapping paper and Home Screen widgets.</li>
 <li><strong>Made for iPhone Duo too.</strong> Half-open, you trace on the lower half while the whole wall or window grows on the upper half.</li>
 </ul>
-<p><strong>App Store:</strong> Coming soon. Free download, 7-day free trial, then a one-time US$2.99 unlock. No subscription.</p>
+<p><strong>App Store:</strong> <a href="https://apps.apple.com/app/id6853592663">Download Tracetile on the App Store</a>. Free download, 7-day free trial, then a one-time US$2.99 unlock. No subscription.</p>
 <p><a href="guide/">Read the user guide</a> · <a href="support/">Support</a> · <a href="privacy/">Privacy policy</a></p>
 """
 
@@ -61,7 +61,7 @@ ZH["index"] = """
 <li><strong>帶得走。</strong>桌布、社群圖、重播描線的短影片、明信片、書籤、包裝紙，還有桌面小工具。</li>
 <li><strong>iPhone Duo 也好用。</strong>半開時在下半面描，上半面同時看整面牆或窗景慢慢長出來。</li>
 </ul>
-<p><strong>App Store：</strong>即將上架。免費下載、7 天免費試用，之後一次付清 US$2.99 解鎖。沒有訂閱。</p>
+<p><strong>App Store：</strong><a href="https://apps.apple.com/app/id6853592663">到 App Store 下載描花磚</a>。免費下載、7 天免費試用，之後一次付清 US$2.99 解鎖。沒有訂閱。</p>
 <p><a href="guide/">看使用說明</a> · <a href="support/">支援</a> · <a href="privacy/">隱私權政策</a></p>
 """
 
@@ -423,7 +423,7 @@ LLMS = """# Tracetile: Trace Tile Art（描花磚：老花磚與鐵窗花描線�
 
 > Tracetile is an iPhone app for tracing vintage floor tiles and old iron window grilles: trace one part and the symmetrical parts grow with it. It is for people who don't draw and want a few calm minutes. Finished pieces can become wallpapers, images, short replay videos, printable PDFs and Home Screen widgets. Free download, 7-day free trial, then a one-time US$2.99 unlock. No subscription, no ads, no account and no data collection. Interface languages: English and Traditional Chinese.
 
-- App Store: Coming soon
+- App Store: https://apps.apple.com/app/id6853592663
 - Pricing: Free download, 7-day free trial, then one-time US$2.99 unlock
 - Last updated: %(date)s, version %(ver)s
 - Platform: iPhone, iOS 18 or later. On iPhone Duo (iOS 27.1 or later) it adapts to the fold: half-open shows tracing on the lower half and the growing wall or window on the upper half; fully open shows a larger layout.

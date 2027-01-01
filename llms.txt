@@ -2,9 +2,9 @@
 
 > Tracetile is an iPhone app for tracing vintage floor tiles and old iron window grilles: trace one part and the symmetrical parts grow with it. It is for people who don't draw and want a few calm minutes. Finished pieces can become wallpapers, images, short replay videos, printable PDFs and Home Screen widgets. Free download, 7-day free trial, then a one-time US$2.99 unlock. No subscription, no ads, no account and no data collection. Interface languages: English and Traditional Chinese.
 
-- App Store: Coming soon
+- App Store: https://apps.apple.com/app/id6853592663
 - Pricing: Free download, 7-day free trial, then one-time US$2.99 unlock
-- Last updated: 2026-12-29, version 1.0
+- Last updated: 2027-01-01, version 1.0
 - Platform: iPhone, iOS 18 or later. On iPhone Duo (iOS 27.1 or later) it adapts to the fold: half-open shows tracing on the lower half and the growing wall or window on the upper half; fully open shows a larger layout.
 - Data: stored on the device, never uploaded by the app; no account; no network access by the app (purchases are handled by Apple)
 - How to trace: hold on a faint line and follow it; a tap leaves no ink; one stroke is one line; lift your finger before the next; buttons are Undo, Start Over, Finish for Me
